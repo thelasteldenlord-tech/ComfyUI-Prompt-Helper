@@ -344,6 +344,17 @@ const GUIDES: GuideDef[] = [
     prompt: 'cinematic lighting, hyperrealistic, sharp focus, 4k, enhanced details, professional photography',
     negative: 'blur, low quality, bad anatomy, text, watermark, artifacts',
     resolution: '1024x1024'
+  },
+  {
+    id: 'horror',
+    title: 'Horror Scene',
+    icon: <Zap size={16} />,
+    description: 'Create eerie horror scenes with dark, moody lighting and unsettling details. Perfect for horror-themed art.',
+    nodes: 'Standard txt2img. Use dark and moody lighting tags. 1024x1024 or 768x1024 resolution.',
+    model: 'Any SDXL Variant',
+    prompt: 'dark and moody, eerie atmosphere, foggy, abandoned building, creepy details, unsettling shadows, horror scene, night time, dim lighting, haunted, slasher, splatter, gore, survival, monster, supernatural, ghost, vampire, zombie, werewolf, demonic, cannibal, body horror, psychological, psycho-biddy, gothic, occult, haunted house, ghost story, urban legend, eco-horror, alien, cosmic, creature feature, splatterpunk, torture porn, j-horror, k-horror, erotic horror, comedy horror, monster comedy, natural horror, found footage, silent horror, mummy, occult detective, apocalyptic, post-apocalyptic, dystopian, science fiction horror, religious horror, historical horror, folk horror, survival horror, slasher flick, body horror, unsettling shadows, haunted house, creepy forest',
+    negative: 'worst quality, low quality, blurry, distorted, cartoonish, bright, cheerful, colorful, happy, peaceful, serene, cute, adorableunrealistic, text, watermark', 
+    resolution: '1024x1024' 
   }
 ];
 
